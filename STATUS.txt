@@ -1,0 +1,12 @@
+StormScope ČHMÚ poller
+runAt:        2026-12-12T10:32:00.987Z
+pastCount:    144
+nowcastCount: 6
+oldestPast:   2026-12-11T22:35:00.000Z
+latestPast:   2026-12-12T10:30:00.000Z
+framesWritten: 150
+framesCopied:  0
+framesMissing: 0
+bbox:         [11.267,48.047,19.624,51.458]
+pixel:        {"width":598,"height":381}
+source:       https://opendata.chmi.cz/
