@@ -1,0 +1,1379 @@
+{
+  "schema": 2,
+  "generatedAt": 1798292458,
+  "bbox": [
+    11.267,
+    48.047,
+    19.624,
+    51.458
+  ],
+  "pixel": {
+    "width": 598,
+    "height": 381
+  },
+  "pastCount": 144,
+  "nowcastCount": 6,
+  "frames": [
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0145.0.png",
+      "type": "past",
+      "time": 1798249500,
+      "leadMin": 0,
+      "sha": "a70d8a0b7c32",
+      "sizeBytes": 771,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a70d8a0b7c32.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0150.0.png",
+      "type": "past",
+      "time": 1798249800,
+      "leadMin": 0,
+      "sha": "a9b666d12df6",
+      "sizeBytes": 754,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a9b666d12df6.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0155.0.png",
+      "type": "past",
+      "time": 1798250100,
+      "leadMin": 0,
+      "sha": "d432c517414f",
+      "sizeBytes": 802,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/d432c517414f.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0200.0.png",
+      "type": "past",
+      "time": 1798250400,
+      "leadMin": 0,
+      "sha": "4be737db5e2f",
+      "sizeBytes": 754,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/4be737db5e2f.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0205.0.png",
+      "type": "past",
+      "time": 1798250700,
+      "leadMin": 0,
+      "sha": "34c82801c1ef",
+      "sizeBytes": 804,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/34c82801c1ef.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0210.0.png",
+      "type": "past",
+      "time": 1798251000,
+      "leadMin": 0,
+      "sha": "6ce532e6474b",
+      "sizeBytes": 758,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/6ce532e6474b.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0215.0.png",
+      "type": "past",
+      "time": 1798251300,
+      "leadMin": 0,
+      "sha": "85862a294287",
+      "sizeBytes": 748,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/85862a294287.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0220.0.png",
+      "type": "past",
+      "time": 1798251600,
+      "leadMin": 0,
+      "sha": "df58f9069a59",
+      "sizeBytes": 825,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/df58f9069a59.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0225.0.png",
+      "type": "past",
+      "time": 1798251900,
+      "leadMin": 0,
+      "sha": "f59288458e1a",
+      "sizeBytes": 803,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f59288458e1a.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0230.0.png",
+      "type": "past",
+      "time": 1798252200,
+      "leadMin": 0,
+      "sha": "d4e8fb887922",
+      "sizeBytes": 779,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/d4e8fb887922.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0235.0.png",
+      "type": "past",
+      "time": 1798252500,
+      "leadMin": 0,
+      "sha": "d6ac8323288c",
+      "sizeBytes": 763,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/d6ac8323288c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0240.0.png",
+      "type": "past",
+      "time": 1798252800,
+      "leadMin": 0,
+      "sha": "9646bc09e011",
+      "sizeBytes": 740,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9646bc09e011.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0245.0.png",
+      "type": "past",
+      "time": 1798253100,
+      "leadMin": 0,
+      "sha": "49eb1096fe4c",
+      "sizeBytes": 753,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/49eb1096fe4c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0250.0.png",
+      "type": "past",
+      "time": 1798253400,
+      "leadMin": 0,
+      "sha": "d1b9efd16b07",
+      "sizeBytes": 768,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/d1b9efd16b07.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0255.0.png",
+      "type": "past",
+      "time": 1798253700,
+      "leadMin": 0,
+      "sha": "3819593df9dc",
+      "sizeBytes": 760,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/3819593df9dc.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0300.0.png",
+      "type": "past",
+      "time": 1798254000,
+      "leadMin": 0,
+      "sha": "9875c84022f5",
+      "sizeBytes": 756,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9875c84022f5.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0305.0.png",
+      "type": "past",
+      "time": 1798254300,
+      "leadMin": 0,
+      "sha": "5794c3fb0d08",
+      "sizeBytes": 815,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5794c3fb0d08.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0310.0.png",
+      "type": "past",
+      "time": 1798254600,
+      "leadMin": 0,
+      "sha": "5c96dbf67272",
+      "sizeBytes": 799,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5c96dbf67272.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0315.0.png",
+      "type": "past",
+      "time": 1798254900,
+      "leadMin": 0,
+      "sha": "db63a14615db",
+      "sizeBytes": 756,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/db63a14615db.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0320.0.png",
+      "type": "past",
+      "time": 1798255200,
+      "leadMin": 0,
+      "sha": "027e7411e059",
+      "sizeBytes": 730,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/027e7411e059.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0325.0.png",
+      "type": "past",
+      "time": 1798255500,
+      "leadMin": 0,
+      "sha": "73f62665ce22",
+      "sizeBytes": 748,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/73f62665ce22.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0330.0.png",
+      "type": "past",
+      "time": 1798255800,
+      "leadMin": 0,
+      "sha": "b8419f0bed21",
+      "sizeBytes": 739,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/b8419f0bed21.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0335.0.png",
+      "type": "past",
+      "time": 1798256100,
+      "leadMin": 0,
+      "sha": "ce3d22f22159",
+      "sizeBytes": 753,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/ce3d22f22159.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0340.0.png",
+      "type": "past",
+      "time": 1798256400,
+      "leadMin": 0,
+      "sha": "ab005003c429",
+      "sizeBytes": 738,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/ab005003c429.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0345.0.png",
+      "type": "past",
+      "time": 1798256700,
+      "leadMin": 0,
+      "sha": "c26eecc49360",
+      "sizeBytes": 739,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c26eecc49360.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0350.0.png",
+      "type": "past",
+      "time": 1798257000,
+      "leadMin": 0,
+      "sha": "945aa25a6b0e",
+      "sizeBytes": 768,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/945aa25a6b0e.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0355.0.png",
+      "type": "past",
+      "time": 1798257300,
+      "leadMin": 0,
+      "sha": "b0d8016b39f9",
+      "sizeBytes": 757,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/b0d8016b39f9.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0400.0.png",
+      "type": "past",
+      "time": 1798257600,
+      "leadMin": 0,
+      "sha": "5fb908cf4a99",
+      "sizeBytes": 747,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5fb908cf4a99.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0405.0.png",
+      "type": "past",
+      "time": 1798257900,
+      "leadMin": 0,
+      "sha": "a70193cab9aa",
+      "sizeBytes": 760,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a70193cab9aa.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0410.0.png",
+      "type": "past",
+      "time": 1798258200,
+      "leadMin": 0,
+      "sha": "f97b9073a2b5",
+      "sizeBytes": 757,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f97b9073a2b5.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0415.0.png",
+      "type": "past",
+      "time": 1798258500,
+      "leadMin": 0,
+      "sha": "027e7411e059",
+      "sizeBytes": 730,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/027e7411e059.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0420.0.png",
+      "type": "past",
+      "time": 1798258800,
+      "leadMin": 0,
+      "sha": "565575a60c9d",
+      "sizeBytes": 763,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/565575a60c9d.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0425.0.png",
+      "type": "past",
+      "time": 1798259100,
+      "leadMin": 0,
+      "sha": "75d0e5bbca1e",
+      "sizeBytes": 757,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/75d0e5bbca1e.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0430.0.png",
+      "type": "past",
+      "time": 1798259400,
+      "leadMin": 0,
+      "sha": "4c0de820556c",
+      "sizeBytes": 739,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/4c0de820556c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0435.0.png",
+      "type": "past",
+      "time": 1798259700,
+      "leadMin": 0,
+      "sha": "2578fc154dd1",
+      "sizeBytes": 753,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/2578fc154dd1.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0440.0.png",
+      "type": "past",
+      "time": 1798260000,
+      "leadMin": 0,
+      "sha": "5ce94b88e1ce",
+      "sizeBytes": 758,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5ce94b88e1ce.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0445.0.png",
+      "type": "past",
+      "time": 1798260300,
+      "leadMin": 0,
+      "sha": "3fa48ce94c51",
+      "sizeBytes": 758,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/3fa48ce94c51.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0450.0.png",
+      "type": "past",
+      "time": 1798260600,
+      "leadMin": 0,
+      "sha": "a5951f802a97",
+      "sizeBytes": 765,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a5951f802a97.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0455.0.png",
+      "type": "past",
+      "time": 1798260900,
+      "leadMin": 0,
+      "sha": "a15e378650d6",
+      "sizeBytes": 756,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a15e378650d6.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0500.0.png",
+      "type": "past",
+      "time": 1798261200,
+      "leadMin": 0,
+      "sha": "8616b71c1172",
+      "sizeBytes": 769,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/8616b71c1172.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0505.0.png",
+      "type": "past",
+      "time": 1798261500,
+      "leadMin": 0,
+      "sha": "a93e5ad2c1d8",
+      "sizeBytes": 791,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a93e5ad2c1d8.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0510.0.png",
+      "type": "past",
+      "time": 1798261800,
+      "leadMin": 0,
+      "sha": "9d5ee70d9563",
+      "sizeBytes": 814,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9d5ee70d9563.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0515.0.png",
+      "type": "past",
+      "time": 1798262100,
+      "leadMin": 0,
+      "sha": "0c3ba55e47ba",
+      "sizeBytes": 858,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/0c3ba55e47ba.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0520.0.png",
+      "type": "past",
+      "time": 1798262400,
+      "leadMin": 0,
+      "sha": "1859714f5ff5",
+      "sizeBytes": 762,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/1859714f5ff5.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0525.0.png",
+      "type": "past",
+      "time": 1798262700,
+      "leadMin": 0,
+      "sha": "027e7411e059",
+      "sizeBytes": 730,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/027e7411e059.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0530.0.png",
+      "type": "past",
+      "time": 1798263000,
+      "leadMin": 0,
+      "sha": "b6c7e39702fb",
+      "sizeBytes": 731,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/b6c7e39702fb.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0535.0.png",
+      "type": "past",
+      "time": 1798263300,
+      "leadMin": 0,
+      "sha": "40cc3d42f481",
+      "sizeBytes": 743,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/40cc3d42f481.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0540.0.png",
+      "type": "past",
+      "time": 1798263600,
+      "leadMin": 0,
+      "sha": "4d62f42154e4",
+      "sizeBytes": 745,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/4d62f42154e4.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0545.0.png",
+      "type": "past",
+      "time": 1798263900,
+      "leadMin": 0,
+      "sha": "027e7411e059",
+      "sizeBytes": 730,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/027e7411e059.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0550.0.png",
+      "type": "past",
+      "time": 1798264200,
+      "leadMin": 0,
+      "sha": "62da8b7b051b",
+      "sizeBytes": 751,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/62da8b7b051b.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0555.0.png",
+      "type": "past",
+      "time": 1798264500,
+      "leadMin": 0,
+      "sha": "13405ee758ba",
+      "sizeBytes": 759,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/13405ee758ba.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0600.0.png",
+      "type": "past",
+      "time": 1798264800,
+      "leadMin": 0,
+      "sha": "2bdd6ad42550",
+      "sizeBytes": 749,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/2bdd6ad42550.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0605.0.png",
+      "type": "past",
+      "time": 1798265100,
+      "leadMin": 0,
+      "sha": "88e0de81e931",
+      "sizeBytes": 763,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/88e0de81e931.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0610.0.png",
+      "type": "past",
+      "time": 1798265400,
+      "leadMin": 0,
+      "sha": "6a401e5b4ad0",
+      "sizeBytes": 735,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/6a401e5b4ad0.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0615.0.png",
+      "type": "past",
+      "time": 1798265700,
+      "leadMin": 0,
+      "sha": "34b14cae4bb2",
+      "sizeBytes": 753,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/34b14cae4bb2.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0620.0.png",
+      "type": "past",
+      "time": 1798266000,
+      "leadMin": 0,
+      "sha": "0f01c22dd3b8",
+      "sizeBytes": 803,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/0f01c22dd3b8.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0625.0.png",
+      "type": "past",
+      "time": 1798266300,
+      "leadMin": 0,
+      "sha": "cdc30ba262ca",
+      "sizeBytes": 743,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/cdc30ba262ca.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0630.0.png",
+      "type": "past",
+      "time": 1798266600,
+      "leadMin": 0,
+      "sha": "e2cf173ae952",
+      "sizeBytes": 756,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/e2cf173ae952.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0635.0.png",
+      "type": "past",
+      "time": 1798266900,
+      "leadMin": 0,
+      "sha": "25cba4d05a17",
+      "sizeBytes": 762,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/25cba4d05a17.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0640.0.png",
+      "type": "past",
+      "time": 1798267200,
+      "leadMin": 0,
+      "sha": "11c68cb2f060",
+      "sizeBytes": 756,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/11c68cb2f060.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0645.0.png",
+      "type": "past",
+      "time": 1798267500,
+      "leadMin": 0,
+      "sha": "cb2362620ed8",
+      "sizeBytes": 760,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/cb2362620ed8.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0650.0.png",
+      "type": "past",
+      "time": 1798267800,
+      "leadMin": 0,
+      "sha": "8f5f5e6932f8",
+      "sizeBytes": 774,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/8f5f5e6932f8.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0655.0.png",
+      "type": "past",
+      "time": 1798268100,
+      "leadMin": 0,
+      "sha": "5bd189feb7de",
+      "sizeBytes": 813,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5bd189feb7de.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0700.0.png",
+      "type": "past",
+      "time": 1798268400,
+      "leadMin": 0,
+      "sha": "9dfebdb171e1",
+      "sizeBytes": 793,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9dfebdb171e1.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0705.0.png",
+      "type": "past",
+      "time": 1798268700,
+      "leadMin": 0,
+      "sha": "03fc0305622e",
+      "sizeBytes": 793,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/03fc0305622e.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0710.0.png",
+      "type": "past",
+      "time": 1798269000,
+      "leadMin": 0,
+      "sha": "7b362b7c7247",
+      "sizeBytes": 803,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/7b362b7c7247.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0715.0.png",
+      "type": "past",
+      "time": 1798269300,
+      "leadMin": 0,
+      "sha": "1d944bd535ce",
+      "sizeBytes": 781,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/1d944bd535ce.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0720.0.png",
+      "type": "past",
+      "time": 1798269600,
+      "leadMin": 0,
+      "sha": "de258e0b88c4",
+      "sizeBytes": 836,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/de258e0b88c4.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0725.0.png",
+      "type": "past",
+      "time": 1798269900,
+      "leadMin": 0,
+      "sha": "f5168b77531c",
+      "sizeBytes": 847,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f5168b77531c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0730.0.png",
+      "type": "past",
+      "time": 1798270200,
+      "leadMin": 0,
+      "sha": "c0aef9a67d26",
+      "sizeBytes": 771,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c0aef9a67d26.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0735.0.png",
+      "type": "past",
+      "time": 1798270500,
+      "leadMin": 0,
+      "sha": "f49be4d4575a",
+      "sizeBytes": 781,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f49be4d4575a.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0740.0.png",
+      "type": "past",
+      "time": 1798270800,
+      "leadMin": 0,
+      "sha": "90e4dbcde115",
+      "sizeBytes": 767,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/90e4dbcde115.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0745.0.png",
+      "type": "past",
+      "time": 1798271100,
+      "leadMin": 0,
+      "sha": "47cec565562f",
+      "sizeBytes": 879,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/47cec565562f.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0750.0.png",
+      "type": "past",
+      "time": 1798271400,
+      "leadMin": 0,
+      "sha": "f9ed64c1de2b",
+      "sizeBytes": 760,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f9ed64c1de2b.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0755.0.png",
+      "type": "past",
+      "time": 1798271700,
+      "leadMin": 0,
+      "sha": "adc4963336e1",
+      "sizeBytes": 769,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/adc4963336e1.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0800.0.png",
+      "type": "past",
+      "time": 1798272000,
+      "leadMin": 0,
+      "sha": "9df40b11b956",
+      "sizeBytes": 763,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9df40b11b956.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0805.0.png",
+      "type": "past",
+      "time": 1798272300,
+      "leadMin": 0,
+      "sha": "f41f50fb63d2",
+      "sizeBytes": 769,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f41f50fb63d2.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0810.0.png",
+      "type": "past",
+      "time": 1798272600,
+      "leadMin": 0,
+      "sha": "98557236d29c",
+      "sizeBytes": 763,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/98557236d29c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0815.0.png",
+      "type": "past",
+      "time": 1798272900,
+      "leadMin": 0,
+      "sha": "1e2f46bdcd6b",
+      "sizeBytes": 791,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/1e2f46bdcd6b.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0820.0.png",
+      "type": "past",
+      "time": 1798273200,
+      "leadMin": 0,
+      "sha": "0255a798a200",
+      "sizeBytes": 820,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/0255a798a200.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0825.0.png",
+      "type": "past",
+      "time": 1798273500,
+      "leadMin": 0,
+      "sha": "fa3562e274ae",
+      "sizeBytes": 773,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/fa3562e274ae.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0830.0.png",
+      "type": "past",
+      "time": 1798273800,
+      "leadMin": 0,
+      "sha": "d02548c036f8",
+      "sizeBytes": 765,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/d02548c036f8.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0835.0.png",
+      "type": "past",
+      "time": 1798274100,
+      "leadMin": 0,
+      "sha": "030ed96e757f",
+      "sizeBytes": 737,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/030ed96e757f.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0840.0.png",
+      "type": "past",
+      "time": 1798274400,
+      "leadMin": 0,
+      "sha": "99f53ccdd4c3",
+      "sizeBytes": 759,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/99f53ccdd4c3.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0845.0.png",
+      "type": "past",
+      "time": 1798274700,
+      "leadMin": 0,
+      "sha": "af5bd2eb07c4",
+      "sizeBytes": 750,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/af5bd2eb07c4.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0850.0.png",
+      "type": "past",
+      "time": 1798275000,
+      "leadMin": 0,
+      "sha": "0e7094ffded4",
+      "sizeBytes": 773,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/0e7094ffded4.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0855.0.png",
+      "type": "past",
+      "time": 1798275300,
+      "leadMin": 0,
+      "sha": "667541b3cf37",
+      "sizeBytes": 794,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/667541b3cf37.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0900.0.png",
+      "type": "past",
+      "time": 1798275600,
+      "leadMin": 0,
+      "sha": "9b5a2189e518",
+      "sizeBytes": 802,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9b5a2189e518.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0905.0.png",
+      "type": "past",
+      "time": 1798275900,
+      "leadMin": 0,
+      "sha": "8b051487c4e3",
+      "sizeBytes": 762,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/8b051487c4e3.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0910.0.png",
+      "type": "past",
+      "time": 1798276200,
+      "leadMin": 0,
+      "sha": "34b4ed09cf6d",
+      "sizeBytes": 775,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/34b4ed09cf6d.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0915.0.png",
+      "type": "past",
+      "time": 1798276500,
+      "leadMin": 0,
+      "sha": "e0aa8e27121e",
+      "sizeBytes": 761,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/e0aa8e27121e.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0920.0.png",
+      "type": "past",
+      "time": 1798276800,
+      "leadMin": 0,
+      "sha": "20f8ffeed068",
+      "sizeBytes": 748,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/20f8ffeed068.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0925.0.png",
+      "type": "past",
+      "time": 1798277100,
+      "leadMin": 0,
+      "sha": "caf8b999ab0b",
+      "sizeBytes": 748,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/caf8b999ab0b.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0930.0.png",
+      "type": "past",
+      "time": 1798277400,
+      "leadMin": 0,
+      "sha": "5d9cd80cb5e6",
+      "sizeBytes": 764,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d9cd80cb5e6.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0935.0.png",
+      "type": "past",
+      "time": 1798277700,
+      "leadMin": 0,
+      "sha": "0e549e60cf94",
+      "sizeBytes": 787,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/0e549e60cf94.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0940.0.png",
+      "type": "past",
+      "time": 1798278000,
+      "leadMin": 0,
+      "sha": "bd6786621464",
+      "sizeBytes": 757,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/bd6786621464.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0945.0.png",
+      "type": "past",
+      "time": 1798278300,
+      "leadMin": 0,
+      "sha": "43526c94718e",
+      "sizeBytes": 782,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/43526c94718e.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0950.0.png",
+      "type": "past",
+      "time": 1798278600,
+      "leadMin": 0,
+      "sha": "5ca0d13c6c66",
+      "sizeBytes": 792,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5ca0d13c6c66.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.0955.0.png",
+      "type": "past",
+      "time": 1798278900,
+      "leadMin": 0,
+      "sha": "9f3b85e9d992",
+      "sizeBytes": 802,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/9f3b85e9d992.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1000.0.png",
+      "type": "past",
+      "time": 1798279200,
+      "leadMin": 0,
+      "sha": "afe4e690b341",
+      "sizeBytes": 844,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/afe4e690b341.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1005.0.png",
+      "type": "past",
+      "time": 1798279500,
+      "leadMin": 0,
+      "sha": "50e205ea735c",
+      "sizeBytes": 748,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/50e205ea735c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1010.0.png",
+      "type": "past",
+      "time": 1798279800,
+      "leadMin": 0,
+      "sha": "c46f6f5ee1be",
+      "sizeBytes": 743,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c46f6f5ee1be.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1015.0.png",
+      "type": "past",
+      "time": 1798280100,
+      "leadMin": 0,
+      "sha": "c2941a2f7f35",
+      "sizeBytes": 764,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c2941a2f7f35.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1020.0.png",
+      "type": "past",
+      "time": 1798280400,
+      "leadMin": 0,
+      "sha": "f98872534ae0",
+      "sizeBytes": 849,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f98872534ae0.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1025.0.png",
+      "type": "past",
+      "time": 1798280700,
+      "leadMin": 0,
+      "sha": "59ca34817797",
+      "sizeBytes": 785,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/59ca34817797.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1030.0.png",
+      "type": "past",
+      "time": 1798281000,
+      "leadMin": 0,
+      "sha": "792ee84e8a63",
+      "sizeBytes": 861,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/792ee84e8a63.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1035.0.png",
+      "type": "past",
+      "time": 1798281300,
+      "leadMin": 0,
+      "sha": "5043ecac2cec",
+      "sizeBytes": 764,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5043ecac2cec.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1040.0.png",
+      "type": "past",
+      "time": 1798281600,
+      "leadMin": 0,
+      "sha": "5c06f4a6787a",
+      "sizeBytes": 736,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5c06f4a6787a.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1045.0.png",
+      "type": "past",
+      "time": 1798281900,
+      "leadMin": 0,
+      "sha": "cf1429863671",
+      "sizeBytes": 758,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/cf1429863671.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1050.0.png",
+      "type": "past",
+      "time": 1798282200,
+      "leadMin": 0,
+      "sha": "5f8611784307",
+      "sizeBytes": 793,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5f8611784307.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1055.0.png",
+      "type": "past",
+      "time": 1798282500,
+      "leadMin": 0,
+      "sha": "50e2bc5b6ff4",
+      "sizeBytes": 805,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/50e2bc5b6ff4.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1100.0.png",
+      "type": "past",
+      "time": 1798282800,
+      "leadMin": 0,
+      "sha": "3b195d807d74",
+      "sizeBytes": 868,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/3b195d807d74.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1105.0.png",
+      "type": "past",
+      "time": 1798283100,
+      "leadMin": 0,
+      "sha": "f26cc155d2fe",
+      "sizeBytes": 839,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f26cc155d2fe.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1110.0.png",
+      "type": "past",
+      "time": 1798283400,
+      "leadMin": 0,
+      "sha": "423b6c37a8f9",
+      "sizeBytes": 777,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/423b6c37a8f9.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1115.0.png",
+      "type": "past",
+      "time": 1798283700,
+      "leadMin": 0,
+      "sha": "970868e0c7d9",
+      "sizeBytes": 778,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/970868e0c7d9.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1120.0.png",
+      "type": "past",
+      "time": 1798284000,
+      "leadMin": 0,
+      "sha": "ef3975291eae",
+      "sizeBytes": 820,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/ef3975291eae.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1125.0.png",
+      "type": "past",
+      "time": 1798284300,
+      "leadMin": 0,
+      "sha": "0fc7a5bad24a",
+      "sizeBytes": 856,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/0fc7a5bad24a.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1130.0.png",
+      "type": "past",
+      "time": 1798284600,
+      "leadMin": 0,
+      "sha": "daf5cf1976d1",
+      "sizeBytes": 896,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/daf5cf1976d1.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1135.0.png",
+      "type": "past",
+      "time": 1798284900,
+      "leadMin": 0,
+      "sha": "8a8c9e2f67de",
+      "sizeBytes": 879,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/8a8c9e2f67de.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1140.0.png",
+      "type": "past",
+      "time": 1798285200,
+      "leadMin": 0,
+      "sha": "6b859e577741",
+      "sizeBytes": 765,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/6b859e577741.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1145.0.png",
+      "type": "past",
+      "time": 1798285500,
+      "leadMin": 0,
+      "sha": "f24cc3f5ecf6",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/f24cc3f5ecf6.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1150.0.png",
+      "type": "past",
+      "time": 1798285800,
+      "leadMin": 0,
+      "sha": "e652d77010fd",
+      "sizeBytes": 788,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/e652d77010fd.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1155.0.png",
+      "type": "past",
+      "time": 1798286100,
+      "leadMin": 0,
+      "sha": "42e4da7d94d7",
+      "sizeBytes": 927,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/42e4da7d94d7.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1200.0.png",
+      "type": "past",
+      "time": 1798286400,
+      "leadMin": 0,
+      "sha": "c4447a19bd4c",
+      "sizeBytes": 787,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c4447a19bd4c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1205.0.png",
+      "type": "past",
+      "time": 1798286700,
+      "leadMin": 0,
+      "sha": "3cc061e04b15",
+      "sizeBytes": 846,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/3cc061e04b15.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1210.0.png",
+      "type": "past",
+      "time": 1798287000,
+      "leadMin": 0,
+      "sha": "400b4054fd5b",
+      "sizeBytes": 778,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/400b4054fd5b.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1215.0.png",
+      "type": "past",
+      "time": 1798287300,
+      "leadMin": 0,
+      "sha": "40e1dc235369",
+      "sizeBytes": 826,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/40e1dc235369.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1220.0.png",
+      "type": "past",
+      "time": 1798287600,
+      "leadMin": 0,
+      "sha": "06b7520dd42e",
+      "sizeBytes": 754,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/06b7520dd42e.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1225.0.png",
+      "type": "past",
+      "time": 1798287900,
+      "leadMin": 0,
+      "sha": "6ed442411bdc",
+      "sizeBytes": 846,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/6ed442411bdc.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1230.0.png",
+      "type": "past",
+      "time": 1798288200,
+      "leadMin": 0,
+      "sha": "d96afc7aab00",
+      "sizeBytes": 794,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/d96afc7aab00.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1235.0.png",
+      "type": "past",
+      "time": 1798288500,
+      "leadMin": 0,
+      "sha": "7f5ea43c3005",
+      "sizeBytes": 844,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/7f5ea43c3005.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1240.0.png",
+      "type": "past",
+      "time": 1798288800,
+      "leadMin": 0,
+      "sha": "ad61c354a585",
+      "sizeBytes": 843,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/ad61c354a585.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1245.0.png",
+      "type": "past",
+      "time": 1798289100,
+      "leadMin": 0,
+      "sha": "86b06fc081dd",
+      "sizeBytes": 791,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/86b06fc081dd.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1250.0.png",
+      "type": "past",
+      "time": 1798289400,
+      "leadMin": 0,
+      "sha": "24ef6e60a6fb",
+      "sizeBytes": 791,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/24ef6e60a6fb.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1255.0.png",
+      "type": "past",
+      "time": 1798289700,
+      "leadMin": 0,
+      "sha": "72e8144068d3",
+      "sizeBytes": 764,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/72e8144068d3.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1300.0.png",
+      "type": "past",
+      "time": 1798290000,
+      "leadMin": 0,
+      "sha": "047ba7bf53c6",
+      "sizeBytes": 814,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/047ba7bf53c6.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1305.0.png",
+      "type": "past",
+      "time": 1798290300,
+      "leadMin": 0,
+      "sha": "66bebf076d89",
+      "sizeBytes": 856,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/66bebf076d89.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1310.0.png",
+      "type": "past",
+      "time": 1798290600,
+      "leadMin": 0,
+      "sha": "c1ef58a7572f",
+      "sizeBytes": 763,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c1ef58a7572f.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1315.0.png",
+      "type": "past",
+      "time": 1798290900,
+      "leadMin": 0,
+      "sha": "fae6652b31d6",
+      "sizeBytes": 758,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/fae6652b31d6.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1320.0.png",
+      "type": "past",
+      "time": 1798291200,
+      "leadMin": 0,
+      "sha": "c6d8578ae1bb",
+      "sizeBytes": 810,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/c6d8578ae1bb.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1325.0.png",
+      "type": "past",
+      "time": 1798291500,
+      "leadMin": 0,
+      "sha": "b71cece30173",
+      "sizeBytes": 807,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/b71cece30173.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1330.0.png",
+      "type": "past",
+      "time": 1798291800,
+      "leadMin": 0,
+      "sha": "36268aca3a13",
+      "sizeBytes": 759,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/36268aca3a13.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1335.0.png",
+      "type": "past",
+      "time": 1798292100,
+      "leadMin": 0,
+      "sha": "256517a30a1c",
+      "sizeBytes": 887,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/256517a30a1c.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.z_cappi020.20261226.1340.0.png",
+      "type": "past",
+      "time": 1798292400,
+      "leadMin": 0,
+      "sha": "a7922ee97333",
+      "sizeBytes": 759,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/a7922ee97333.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.fct_z_cappi020.20261226.1350.10.png",
+      "type": "nowcast",
+      "time": 1798293000,
+      "leadMin": 10,
+      "sha": "5d460d32f5ff",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d460d32f5ff.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.fct_z_cappi020.20261226.1400.20.png",
+      "type": "nowcast",
+      "time": 1798293600,
+      "leadMin": 20,
+      "sha": "5d460d32f5ff",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d460d32f5ff.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.fct_z_cappi020.20261226.1410.30.png",
+      "type": "nowcast",
+      "time": 1798294200,
+      "leadMin": 30,
+      "sha": "5d460d32f5ff",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d460d32f5ff.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.fct_z_cappi020.20261226.1420.40.png",
+      "type": "nowcast",
+      "time": 1798294800,
+      "leadMin": 40,
+      "sha": "5d460d32f5ff",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d460d32f5ff.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.fct_z_cappi020.20261226.1430.50.png",
+      "type": "nowcast",
+      "time": 1798295400,
+      "leadMin": 50,
+      "sha": "5d460d32f5ff",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d460d32f5ff.png"
+    },
+    {
+      "sourceName": "pacz2gmaps3.fct_z_cappi020.20261226.1440.60.png",
+      "type": "nowcast",
+      "time": 1798296000,
+      "leadMin": 60,
+      "sha": "5d460d32f5ff",
+      "sizeBytes": 784,
+      "url": "https://cdn.jsdelivr.net/gh/karel008-sudo/StormScope@chmi-data/frames/5d460d32f5ff.png"
+    }
+  ],
+  "source": {
+    "pseudocappi": "https://opendata.chmi.cz/meteorology/weather/radar/composite/pseudocappi2km/",
+    "forecast": "https://opendata.chmi.cz/meteorology/weather/radar/composite/fct_pseudocappi2km/",
+    "attribution": "© ČHMÚ",
+    "license": "Czech Hydrometeorological Institute open data (https://opendata.chmi.cz/)"
+  },
+  "poller": {
+    "version": "1.0.0",
+    "startedAt": 1798292406,
+    "durationSeconds": 52
+  }
+}
